@@ -1,4 +1,4 @@
-FROM alpinelinux/unbound:latest@sha256:0e9b0f32430f92bbc71af89aa900e97737b113fb29b9ba2f22cecd8d40a7ab41
+FROM alpinelinux/unbound:latest@sha256:2f775b890329cffcae608cb5ee882faed4acf30fb3e29ada032c366d0d97dfb9
 
 LABEL maintainer="https://github.com/jeboehm/docker-mailserver"
 LABEL vendor="https://github.com/jeboehm/docker-mailserver"
