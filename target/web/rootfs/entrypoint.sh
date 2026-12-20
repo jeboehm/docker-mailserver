@@ -1,8 +1,11 @@
 #!/bin/sh
 set -e
 
-# shellcheck disable=SC3028,SC2155
-export APP_SECRET="$(echo $RANDOM | md5sum | head -c 20)"
+# Preserve an externally provided APP_SECRET; otherwise generate 256 bits of CSPRNG entropy.
+if [ -z "${APP_SECRET}" ]; then
+	APP_SECRET="$(head -c 32 /dev/urandom | od -An -tx1 | tr -d ' \n')"
+	export APP_SECRET
+fi
 
 [ "$#" -gt 0 ] && exec "$@"
 

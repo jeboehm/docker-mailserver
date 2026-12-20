@@ -28,7 +28,8 @@ fi
 openssl req -x509 -newkey rsa:4096 -keyout "${TARGET_DIRECTORY}/tls.key" -out "${TARGET_DIRECTORY}/tls.crt" -sha256 \
 	-days 365 -nodes -subj "/C=XX/ST=StateName/L=CityName/O=CompanyName/OU=CompanySectionName/CN=CommonNameOrHostname"
 
-chmod 0644 "${TARGET_DIRECTORY}/tls.crt" "${TARGET_DIRECTORY}/tls.key"
+chmod 0644 "${TARGET_DIRECTORY}/tls.crt"
+chmod 0600 "${TARGET_DIRECTORY}/tls.key"
 
 echo "TLS certificate was successfully created! Exiting..."
 
