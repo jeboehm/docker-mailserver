@@ -1,4 +1,4 @@
-FROM rspamd/rspamd:4.3@sha256:2a58b9e2dd2fdae4a0540ea01f14ed62e2f07f08287260626f8148b693dcd546
+FROM rspamd/rspamd:4.3@sha256:54e7e8355c077345fccc12ddf0175bba4c73fe6dd7ac6aaaa22b44d12edad806
 
 LABEL maintainer="https://github.com/jeboehm/docker-mailserver"
 LABEL vendor="https://github.com/jeboehm/docker-mailserver"
